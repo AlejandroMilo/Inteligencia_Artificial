@@ -1,5 +1,4 @@
-
-# PYTHON
+﻿# PYTHON
 venv/
 .venv/
 __pycache__/
@@ -9,9 +8,9 @@ __pycache__/
 .ipynb_checkpoints/
 
 # DATASETS
-datasets/*
-!datasets/README.md
-!datasets/.gitkeep
+AgroIA/datasets/*
+!AgroIA/datasets/README.md
+!AgroIA/datasets/.gitkeep
 
 # IDE
 .idea/
@@ -50,31 +49,27 @@ desktop.ini
 *.bak
 
 # EXCEPCIONES: ARCHIVOS DE COMPILACION NECESARIOS
-!app_movil/build/
-!app_movil/build/app/
-!app_movil/build/app/outputs/
-!app_movil/build/app/outputs/apk/
-!app_movil/build/app/outputs/apk/release/
-!app_movil/build/app/outputs/flutter-apk/
+!AgroIA/app_movil/build/
+!AgroIA/app_movil/build/app/
+!AgroIA/app_movil/build/app/outputs/
+!AgroIA/app_movil/build/app/outputs/apk/
+!AgroIA/app_movil/build/app/outputs/apk/release/
+!AgroIA/app_movil/build/app/outputs/flutter-apk/
 
-# EXCEPCION: conservar solo el APK final de AgroIA
-app_movil/build/**
-!app_movil/build/app/
-app_movil/build/app/**
-!app_movil/build/app/outputs/
-app_movil/build/app/outputs/**
-!app_movil/build/app/outputs/apk/
-app_movil/build/app/outputs/apk/**
-!app_movil/build/app/outputs/apk/release/
-app_movil/build/app/outputs/apk/release/**
-!app_movil/build/app/outputs/apk/release/app-release.apk
+# CONSERVAR SOLO EL APK FINAL
+AgroIA/app_movil/build/**
+!AgroIA/app_movil/build/app/
+AgroIA/app_movil/build/app/**
+!AgroIA/app_movil/build/app/outputs/
+AgroIA/app_movil/build/app/outputs/**
+!AgroIA/app_movil/build/app/outputs/apk/
+AgroIA/app_movil/build/app/outputs/apk/**
+!AgroIA/app_movil/build/app/outputs/apk/release/
+AgroIA/app_movil/build/app/outputs/apk/release/**
+!AgroIA/app_movil/build/app/outputs/apk/release/app-release.apk
 
 # ARCHIVOS PESADOS QUE SE CONSERVAN LOCALMENTE
-extras/bibliotecas_android/
-scripts/resultadosColab/*.zip
-modelos/entrenamiento/*.keras
-modelos/entrenamiento/agroia_efficientnetb0_float32.tflite
-modelos/entrenamiento/pesos_ultima_epoca.weights.h5
+AgroIA/extras/bibliotecas_android/
+AgroIA/scripts/resultadosColab/*.zip
+AgroIA/modelos/entrenamiento/
 
-# MODELOS DE ENTRENAMIENTO: conservar localmente
-modelos/entrenamiento/
