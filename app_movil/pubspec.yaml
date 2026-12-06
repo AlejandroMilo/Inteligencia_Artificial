@@ -1,0 +1,40 @@
+name: agroia
+description: Sistema móvil offline para identificación de enfermedades del tabaco mediante visión artificial.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  tflite_flutter: ^0.12.1
+  image_picker: ^1.0.0
+  sqflite: ^2.3.0
+  path: ^1.8.0
+  shared_preferences: ^2.2.2
+  image: ^4.2.0
+  camera: ^0.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/modelo/agroia_efficientnetb0_float16.tflite
+    - assets/modelo/agroia_gate_float16.tflite
+    - assets/modelo/gate_meta.json
+    - assets/clases/clases.json
+    - assets/informacion/enfermedades.json
+    - assets/imagenes/
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/iconos/agroia_icon.png"
+  adaptive_icon_background: "#003B16"
+  adaptive_icon_foreground: "assets/iconos/agroia_icon.png"

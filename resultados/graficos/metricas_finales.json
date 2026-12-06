@@ -1,0 +1,31 @@
+{
+    "modelo": "EfficientNetB0",
+    "imagen": "224x224",
+    "clases": 16,
+    "imagenes_test": 155,
+    "accuracy_top1": 0.8129,
+    "accuracy_top3": 0.9677,
+    "modos_confianza": {
+        "equilibrado": {
+            "umbral": 0.6,
+            "aceptadas": 132,
+            "cobertura": 0.8516,
+            "precision_aceptadas": 0.8788
+        },
+        "estricto": {
+            "umbral": 0.7,
+            "aceptadas": 122,
+            "cobertura": 0.7871,
+            "precision_aceptadas": 0.918
+        },
+        "muy_estricto": {
+            "umbral": 0.8,
+            "aceptadas": 104,
+            "cobertura": 0.671,
+            "precision_aceptadas": 0.9423
+        }
+    },
+    "f1_macro": 0.7913,
+    "f1_weighted": 0.8095,
+    "modelo_movil_recomendado": "agroia_efficientnetb0_float16.tflite"
+}

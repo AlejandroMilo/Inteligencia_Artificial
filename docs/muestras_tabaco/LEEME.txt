@@ -1,0 +1,68 @@
+MUESTRAS DE HOJAS DE TABACO PARA PROBAR AGROIA
+================================================
+
+Carpeta: muestras_tabaco
+Contenido: una imagen de cada una de las 16 clases del modelo.
+
+Origen
+------
+Dataset: Tobacco Leaf Abnormality (TLA) / TPDD, repackaging
+"TamAko783/TPDD_Honglin_CLS" en Hugging Face.
+https://huggingface.co/datasets/TamAko783/TPDD_Honglin_CLS
+
+Se tomaron imágenes de la carpeta "test" (100 % reales, sin aumentos).
+Autores originales: Hong Lin, Rita Tse, Su-Kit Tang, Zhenping Qiang,
+Giovanni Pau y colaboradores (Macao Polytechnic University).
+Cita recomendada:
+Lin, H. et al. "Tobacco Plant Disease Dataset (TPDD)", ICDIP 2022.
+DOI: 10.1117/12.2644288
+
+Licencia y uso
+--------------
+Uso académico / no comercial. No redistribuir estas imágenes ni incluirlas
+en el APK sin revisar los términos de los autores originales. Para pruebas
+personales del proyecto, mantén esta nota de atribución.
+
+Archivos
+--------
+01_antracnosis.jpg                  -> anthracnose
+02_pie_negro.jpg                    -> black_shank
+03_mancha_parda.jpg                 -> brown_spot
+04_virus_mosaico_pepino.jpg         -> cmv
+05_mancha_ojo_rana.jpg              -> frog_eye
+06_alteracion_genetica.jpg          -> genetic_abnormality
+07_hoja_sana.jpg                    -> healthy
+08_dano_nematodos.jpg               -> nematodes
+09_dano_polilla_tuberculo.jpg       -> potato_tuber_moth
+10_virus_y_papa.jpg                 -> pvy
+11_quemadura_solar.jpg              -> sunscald
+12_mancha_objetivo.jpg              -> target_spot
+13_virus_mosaico_tabaco.jpg         -> tmv
+14_virus_marchitez_manchada.jpg     -> tswv
+15_moteado_ozono.jpg                -> weather_fleck
+16_tizon_bacteriano.jpg             -> wildfire
+
+Todas son de 384 x 256 píxeles. La app las redimensiona internamente a
+224 x 224, así que no necesitas cambiarles el tamaño. Todas superan el
+filtro de color verde de la app (ratio de verde >= 0,10).
+
+Cómo usarlas
+------------
+1. Copia esta carpeta o algunas imágenes al celular (USB, Google Drive,
+   correo). Evita WhatsApp porque comprime las fotos.
+2. Abre AgroIA y toca "Galería".
+3. Elige una imagen.
+4. Si sale un diagnóstico, la pantalla debe indicar
+   "Guardado en el historial". Luego revisa "Acerca de" >
+   "Historial de análisis".
+
+Sugerencia de orden para probar:
+- 07_hoja_sana.jpg (debería ser el caso más claro)
+- 03_mancha_parda.jpg
+- 16_tizon_bacteriano.jpg
+- 13_virus_mosaico_tabaco.jpg
+- 05_mancha_ojo_rana.jpg
+
+Nota: estas imágenes sirven para comprobar que el flujo funciona
+(diagnóstico + historial). No sirven para medir la precisión real del
+modelo, porque pueden parecerse a imágenes usadas durante el entrenamiento.

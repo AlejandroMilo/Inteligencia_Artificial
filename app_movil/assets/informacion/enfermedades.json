@@ -1,0 +1,178 @@
+{
+    "anthracnose": {
+        "nombre": "Antracnosis",
+        "categoria": "Hongo aéreo",
+        "descripcion": "Enfermedad fúngica que produce lesiones oscuras y hundidas en hojas, tallos y frutos del tabaco. Puede causar defoliación prematura.",
+        "sintomas": "Manchas marrones a negras con bordes definidos, a menudo con halo amarillo alrededor.",
+        "recomendaciones": [
+            "Retira y destruye las hojas con lesiones.",
+            "Mejora la ventilación entre plantas.",
+            "Evita mojar el follaje al regar."
+        ]
+    },
+    "black_shank": {
+        "nombre": "Pie negro",
+        "categoria": "Hongo transmitido por suelo",
+        "descripcion": "Enfermedad causada por Phytophthora nicotianae que afecta la base del tallo y las raíces, provocando marchitez y muerte de la planta.",
+        "sintomas": "Lesiones negras en la base del tallo, marchitez progresiva, podredumbre de raíces.",
+        "recomendaciones": [
+            "Mejora el drenaje y evita el encharcamiento.",
+            "Rota los cultivos con especies no susceptibles.",
+            "Elimina los residuos de cosecha."
+        ]
+    },
+    "brown_spot": {
+        "nombre": "Mancha parda",
+        "categoria": "Hongo aéreo",
+        "descripcion": "Enfermedad fúngica común que produce manchas circulares marrones en las hojas del tabaco.",
+        "sintomas": "Manchas circulares marrones o pardas, a veces con halo amarillo, que pueden coalescer.",
+        "recomendaciones": [
+            "Retira las hojas más afectadas.",
+            "Mejora la ventilación del cultivo.",
+            "Evita el exceso de humedad."
+        ]
+    },
+    "cmv": {
+        "nombre": "Virus del mosaico del pepino",
+        "categoria": "Virus",
+        "descripcion": "Virus transmitido por áfidos que causa mosaico y deformaciones en las hojas del tabaco.",
+        "sintomas": "Patrón de mosaico claro y oscuro en hojas, deformación, crecimiento reducido.",
+        "recomendaciones": [
+            "Controla los pulgones vectores del virus.",
+            "Retira las plantas con síntomas evidentes.",
+            "Desinfecta las herramientas entre plantas."
+        ]
+    },
+    "frog_eye": {
+        "nombre": "Mancha ojo de rana",
+        "categoria": "Hongo aéreo",
+        "descripcion": "Enfermedad fúngica que produce manchas circulares con centro claro y borde oscuro, similar al ojo de una rana.",
+        "sintomas": "Manchas circulares con centro grisáceo y borde marrón oscuro.",
+        "recomendaciones": [
+            "Retira las hojas con manchas activas.",
+            "Mantén buena ventilación y drenaje.",
+            "Evita el riego por aspersión sobre el follaje."
+        ]
+    },
+    "genetic_abnormality": {
+        "nombre": "Alteración genética",
+        "categoria": "Non-parasitario",
+        "descripcion": "Anomalías en el desarrollo de la planta no causadas por patógenos, sino por factores genéticos o ambientales.",
+        "sintomas": "Deformaciones en hojas, crecimiento anormal, coloración atípica sin signos de patógenos.",
+        "recomendaciones": [
+            "Verifica la nutrición y el pH del suelo.",
+            "Mantén un riego y una sombra adecuados.",
+            "Consulta con un agrónomo si el patrón persiste."
+        ]
+    },
+    "healthy": {
+        "nombre": "Hoja sana",
+        "categoria": "Otros",
+        "descripcion": "Hoja de tabaco sin signos visibles de enfermedad o daño.",
+        "sintomas": "Coloración verde uniforme, sin manchas, lesiones o deformaciones.",
+        "recomendaciones": [
+            "Mantén el monitoreo periódico del cultivo.",
+            "Conserva una fertilización equilibrada.",
+            "Evita el exceso de humedad y la compactación."
+        ]
+    },
+    "nematodes": {
+        "nombre": "Daño asociado a nematodos",
+        "categoria": "Plaga",
+        "descripcion": "Daño causado por nematodos en las raíces, que reduce la absorción de agua y nutrientes.",
+        "sintomas": "Marchitez, crecimiento reducido, agallas o nudos en raíces, hojas amarillentas.",
+        "recomendaciones": [
+            "Rota el cultivo con especies no hospedantes.",
+            "Mejora la materia orgánica del suelo.",
+            "Consulta técnicas de control biológico."
+        ]
+    },
+    "potato_tuber_moth": {
+        "nombre": "Daño asociado a polilla del tubérculo",
+        "categoria": "Plaga",
+        "descripcion": "Daño causado por la polilla del tubérculo de la papa, que puede afectar hojas de tabaco creando galerías y minas.",
+        "sintomas": "Minas o galerías en hojas, agujeros, tejido dañado por larvas.",
+        "recomendaciones": [
+            "Monitorea la presencia de larvas.",
+            "Elimina hojas con galerías o minas.",
+            "Consulta el manejo integrado de plagas."
+        ]
+    },
+    "pvy": {
+        "nombre": "Virus Y de la papa",
+        "categoria": "Virus",
+        "descripcion": "Virus transmitido por áfidos que causa mosaico y necrosis en plantas de tabaco.",
+        "sintomas": "Mosaico en hojas, necrosis en venas, deformación, posible caída prematura de hojas.",
+        "recomendaciones": [
+            "Controla los pulgones vectores.",
+            "Retira las plantas infectadas.",
+            "Usa variedades resistentes cuando sea posible."
+        ]
+    },
+    "sunscald": {
+        "nombre": "Quemadura solar",
+        "categoria": "Non-parasitario",
+        "descripcion": "Daño en hojas causado por exposición excesiva al sol intenso, especialmente en condiciones de alto calor.",
+        "sintomas": "Áreas blancas o amarillentas en hojas expuestas al sol, tejido seco y quebradizo.",
+        "recomendaciones": [
+            "Evita la exposición directa al sol en horas críticas.",
+            "Mantén un riego adecuado.",
+            "Aplica sombra parcial en cultivos sensibles."
+        ]
+    },
+    "target_spot": {
+        "nombre": "Mancha objetivo",
+        "categoria": "Hongo transmitido por suelo",
+        "descripcion": "Enfermedad fúngica que produce manchas concéntricas similares a una diana en las hojas.",
+        "sintomas": "Manchas con anillos concéntricos, centro oscuro, bordes definidos.",
+        "recomendaciones": [
+            "Retira y destruye las hojas afectadas.",
+            "Rota los cultivos y evita el encharcamiento.",
+            "Mantén buena ventilación en el lote."
+        ]
+    },
+    "tmv": {
+        "nombre": "Virus del mosaico del tabaco",
+        "categoria": "Virus",
+        "descripcion": "Uno de los virus más conocidos en tabaco, causa mosaico distintivo en hojas y puede reducir significativamente el rendimiento.",
+        "sintomas": "Mosaico claro y oscuro en hojas, arrugamiento, crecimiento reducido.",
+        "recomendaciones": [
+            "Retira las plantas con mosaico evidente.",
+            "Desinfecta manos y herramientas.",
+            "Controla el contacto entre plantas."
+        ]
+    },
+    "tswv": {
+        "nombre": "Virus de la marchitez manchada",
+        "categoria": "Virus",
+        "descripcion": "Virus transmitido por trips que causa marchitez y manchas necróticas en plantas de tabaco.",
+        "sintomas": "Marchitez, manchas anulares, necrosis en hojas y tallos.",
+        "recomendaciones": [
+            "Controla los trips vectores del virus.",
+            "Retira las plantas con síntomas.",
+            "Usa barreras o trampas de monitoreo."
+        ]
+    },
+    "weather_fleck": {
+        "nombre": "Moteado por ozono",
+        "categoria": "Non-parasitario",
+        "descripcion": "Daño causado por contaminación atmosférica (ozono) que produce moteado en hojas de tabaco.",
+        "sintomas": "Puntos pequeños blancuzcos o bronceados dispersos en la superficie de las hojas.",
+        "recomendaciones": [
+            "Reduce la exposición a ozono y contaminación.",
+            "Mantén un riego y una nutrición adecuados.",
+            "Selecciona variedades tolerantes."
+        ]
+    },
+    "wildfire": {
+        "nombre": "Tizón bacteriano del tabaco",
+        "categoria": "Bacteria",
+        "descripcion": "Enfermedad bacteriana que causa lesiones necróticas que se propagan rápidamente en hojas de tabaco.",
+        "sintomas": "Lesiones pequeñas marrones que se amplían rápidamente, halo amarillo, tejido necrótico.",
+        "recomendaciones": [
+            "Retira las hojas con lesiones bacterianas.",
+            "Evita trabajar con follaje húmedo.",
+            "Desinfecta las herramientas de corte."
+        ]
+    }
+}

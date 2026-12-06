@@ -1,0 +1,80 @@
+
+# PYTHON
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# DATASETS
+datasets/*
+!datasets/README.md
+!datasets/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+
+# FLUTTER
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+build/
+
+# ANDROID
+**/.gradle/
+**/local.properties
+*.jks
+*.keystore
+
+# CREDENCIALES
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+*service-account*.json
+
+# SISTEMA
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# TEMPORALES
+*.log
+*.tmp
+*.bak
+
+# EXCEPCIONES: ARCHIVOS DE COMPILACION NECESARIOS
+!app_movil/build/
+!app_movil/build/app/
+!app_movil/build/app/outputs/
+!app_movil/build/app/outputs/apk/
+!app_movil/build/app/outputs/apk/release/
+!app_movil/build/app/outputs/flutter-apk/
+
+# EXCEPCION: conservar solo el APK final de AgroIA
+app_movil/build/**
+!app_movil/build/app/
+app_movil/build/app/**
+!app_movil/build/app/outputs/
+app_movil/build/app/outputs/**
+!app_movil/build/app/outputs/apk/
+app_movil/build/app/outputs/apk/**
+!app_movil/build/app/outputs/apk/release/
+app_movil/build/app/outputs/apk/release/**
+!app_movil/build/app/outputs/apk/release/app-release.apk
+
+# ARCHIVOS PESADOS QUE SE CONSERVAN LOCALMENTE
+extras/bibliotecas_android/
+scripts/resultadosColab/*.zip
+modelos/entrenamiento/*.keras
+modelos/entrenamiento/agroia_efficientnetb0_float32.tflite
+modelos/entrenamiento/pesos_ultima_epoca.weights.h5
+
+# MODELOS DE ENTRENAMIENTO: conservar localmente
+modelos/entrenamiento/

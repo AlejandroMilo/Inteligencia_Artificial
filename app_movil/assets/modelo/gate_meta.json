@@ -1,0 +1,31 @@
+{
+  "modelo": "agroia_gate_float16.tflite",
+  "entrada": [
+    1,
+    224,
+    224,
+    3
+  ],
+  "normalizacion": "float32 0-255 (la normalización va incluida en el modelo)",
+  "salida": "probabilidad de tabaco (sigmoide)",
+  "umbral": 0.59,
+  "far_validacion": 0.0015,
+  "frr_validacion": 0.0,
+  "accuracy_test": 0.9964,
+  "precision_test": 0.9927,
+  "recall_test": 0.9855,
+  "far_test": 0.0015,
+  "frr_test": 0.0145,
+  "balanced_accuracy_test": 0.992,
+  "auc_test": 0.9999,
+  "matriz_confusion": {
+    "tn": 683,
+    "fp": 1,
+    "fn": 2,
+    "tp": 136
+  },
+  "clases": {
+    "0": "otra_hoja",
+    "1": "tabaco"
+  }
+}

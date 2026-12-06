@@ -1,0 +1,39 @@
+{
+    "clases": [
+        "anthracnose",
+        "black_shank",
+        "brown_spot",
+        "cmv",
+        "frog_eye",
+        "genetic_abnormality",
+        "healthy",
+        "nematodes",
+        "potato_tuber_moth",
+        "pvy",
+        "sunscald",
+        "target_spot",
+        "tmv",
+        "tswv",
+        "weather_fleck",
+        "wildfire"
+    ],
+    "nombres_espanol": {
+        "anthracnose": "Antracnosis",
+        "black_shank": "Pie negro",
+        "brown_spot": "Mancha parda",
+        "cmv": "Virus del mosaico del pepino",
+        "frog_eye": "Mancha ojo de rana",
+        "genetic_abnormality": "Alteración genética",
+        "healthy": "Hoja sana",
+        "nematodes": "Daño asociado a nematodos",
+        "potato_tuber_moth": "Daño asociado a polilla del tubérculo",
+        "pvy": "Virus Y de la papa",
+        "sunscald": "Quemadura solar",
+        "target_spot": "Mancha objetivo",
+        "tmv": "Virus del mosaico del tabaco",
+        "tswv": "Virus de la marchitez manchada",
+        "weather_fleck": "Moteado por ozono",
+        "wildfire": "Tizón bacteriano del tabaco"
+    },
+    "total_clases": 16
+}

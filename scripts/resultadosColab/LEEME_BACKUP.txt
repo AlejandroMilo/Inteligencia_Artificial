@@ -1,0 +1,48 @@
+AGROIA - RESPALDO DEL PROYECTO
+==============================
+Generado: 2026-12-02
+
+QUE CONTIENE ESTE ZIP
+---------------------
+  app_movil/       Codigo Flutter, assets y los DOS modelos TFLite
+  modelos/         Modelos Keras/TFLite y reportes de la compuerta
+  resultados/      Metricas oficiales, CSV y matriz de confusion
+  scripts/         Entrenamiento y validacion en Python
+  docs/            Documentacion de entrega (manual, arquitectura, etc.)
+  extras/          Carpeta para fotos reales del usuario
+  *.md, *.py, *.txt  Documentos e instrucciones de la raiz
+
+QUE NO CONTIENE (a proposito)
+-----------------------------
+  datasets/        Demasiado grande y con licencia de terceros
+  venv/            Entorno virtual de Python, se recrea
+  app_movil/build/ Salidas de compilacion (APK, intermedios)
+  .dart_tool/      Cache de Flutter
+  *.zip            Respaldos anteriores
+
+MODELOS INCLUIDOS
+-----------------
+  app_movil/assets/modelo/agroia_gate_float16.tflite            1,86 MB
+  app_movil/assets/modelo/gate_meta.json                        umbral 0,59
+  app_movil/assets/modelo/agroia_efficientnetb0_float16.tflite  7,79 MB
+  modelos/entrenamiento/agroia_efficientnetb0_float32.tflite    respaldo
+  modelos/entrenamiento/*.keras                                 modelos fuente
+
+METRICAS OFICIALES
+------------------
+  Compuerta:  FAR 0,15% | FRR 1,45% | tabaco externo 100% aceptado
+  16 clases:  Top-1 81,29% | Top-3 96,77% | F1 macro 0,7913
+  Ver: resultados/metricas/METRICAS_OFICIALES.md
+
+COMO RESTAURAR
+--------------
+  1. Descomprimir el zip.
+  2. cd app_movil
+  3. flutter pub get
+  4. flutter run            (o flutter build apk --release)
+  Los modelos ya estan en assets/modelo/: no hay que copiar nada.
+
+NOTA
+----
+  El proyecto funciona sin Internet. El AndroidManifest.xml no declara
+  el permiso INTERNET.
